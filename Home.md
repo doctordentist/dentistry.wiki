@@ -1,0 +1,2 @@
+Welcome to the dentistry wiki!
+dentistry is a branch of medicine that consists of the study, diagnosis, prevention, and treatment of diseases and disorders, and conditions of the oral cavity(the mouth), commonly in the dentition(development and arrangement of teeth) as well as oral mucosa.
